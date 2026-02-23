@@ -4,8 +4,7 @@ A beautifully designed **Streamlit** dashboard that flips a coin using **real qu
 
 Instead of pseudorandom number generators, this app harnesses the **Hadamard gate** to place a qubit into genuine quantum superposition, then collapses it with a measurement to produce a truly random result.
 
-<!-- Replace the path below with your own screenshot -->
-<!-- ![App Preview](screenshot.png) -->
+![App Preview](screenshot.png)
 
 ---
 
@@ -45,7 +44,7 @@ Instead of pseudorandom number generators, this app harnesses the **Hadamard gat
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/quantum-coin-flip.git
+git clone https://github.com/lamlearnai/quantum-coin-flip.git
 cd quantum-coin-flip
 
 # Create and activate a virtual environment
